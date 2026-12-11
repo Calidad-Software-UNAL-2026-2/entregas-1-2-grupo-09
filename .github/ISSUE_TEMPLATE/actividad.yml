@@ -52,3 +52,22 @@ body:
         - "No"
     validations:
       required: true
+  - type: textarea
+    id: criterios_cierre
+    attributes:
+      label: Criterios de cierre
+      description: Lista verificable de lo que debe cumplirse para dar la actividad por terminada. El avance de la actividad se mide como criterios cumplidos sobre criterios totales (PMP, sección 6.3).
+      placeholder: |
+        - [ ] Criterios de aceptación de los RF del alcance verificados
+        - [ ] Cobro real aprobado con tarjeta, Nequi y PayPal
+        - [ ] Pull requests revisados e integrados
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias_externas
+    attributes:
+      label: Dependencias externas
+      description: Issues [DEP-XX] de terceros (pasarelas, proveedores, documentos del cliente) que bloquean esta actividad. Cada uno con dueño y fecha límite igual al inicio más tardío (LS) de esta actividad menos 10 días hábiles.
+      placeholder: "Ej: #NN [DEP-01] Habilitación de suscripciones en Wompi. Escribe \"Ninguna\" si no aplica."
+    validations:
+      required: false
